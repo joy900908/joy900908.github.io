@@ -7,45 +7,71 @@
   <meta name="description" content="정부지원금·나라장터 입찰, DART·미국 SEC 공시, 청약 일정, 해외 히트상품 트렌드 요약과 무료 실무 계산기 3종을 매일 제공합니다." />
   <meta name="naver-site-verification" content="fc78ed4bfe776e6cde2ca5a95e7c22214b5ee999" />
   <meta name="google-site-verification" content="RVzOJADleIQoAoMsspRgadfYIdIbjWHaXxbgBZZ8djo" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
-    :root { --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#2563eb; }
+    :root { --bg:#f8fafc; --surface:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#2563eb; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
-    .wrap { max-width:860px; margin:0 auto; padding:40px 20px 64px; }
-    h1 { margin:0 0 8px; font-size:1.75rem; }
-    .lead { color:var(--muted); margin:0 0 28px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; text-decoration:none; color:inherit; display:block; }
-    .card:hover { border-color:var(--accent); box-shadow:0 6px 20px rgba(37,99,235,0.08); }
-    .card h2 { margin:0 0 8px; font-size:1.1rem; color:var(--accent); }
-    .card p { margin:0; font-size:0.92rem; color:var(--muted); }
-    footer { margin-top:40px; font-size:0.84rem; color:#64748b; }
+    body { margin:0; font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
+    .wrap { max-width:980px; margin:0 auto; padding:36px 20px 72px; }
+    .hero {
+      background:linear-gradient(135deg,#0f172a 0%,#1e3a8a 55%,#0f766e 100%);
+      color:#fff; border-radius:22px; padding:42px 34px; margin-bottom:28px;
+      box-shadow:0 20px 44px rgba(15,23,42,0.18);
+    }
+    .pill { display:inline-block; background:rgba(255,255,255,0.14); border:1px solid rgba(255,255,255,0.24); padding:5px 14px; border-radius:999px; font-size:0.8rem; font-weight:600; margin-bottom:14px; }
+    h1 { margin:0 0 10px; font-size:clamp(1.6rem,3.2vw,2.2rem); letter-spacing:-0.025em; }
+    .lead { color:rgba(255,255,255,0.86); margin:0 0 22px; max-width:650px; }
+    .cta-btn { display:inline-block; background:#fff; color:#0f172a; padding:12px 22px; border-radius:12px; font-weight:800; text-decoration:none; font-size:0.94rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card {
+      background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:22px;
+      text-decoration:none; color:inherit; display:block;
+      box-shadow:0 4px 20px rgba(15,23,42,0.05); transition:transform 0.16s ease, border-color 0.16s ease;
+    }
+    .card:hover { transform:translateY(-3px); border-color:var(--accent); }
+    .icon { font-size:1.4rem; margin-bottom:10px; }
+    .card h2 { margin:0 0 8px; font-size:1.08rem; color:var(--text); }
+    .card p { margin:0; font-size:0.89rem; color:var(--muted); }
+    footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--border); font-size:0.83rem; color:#64748b; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+    footer a { color:#64748b; text-decoration:none; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <h1>데일리 실용 인사이트 허브</h1>
-    <p class="lead">공식 공공 API와 글로벌 공개 피드를 매일 수집·검수해 제공하는 화이트햇 실용 정보 포털입니다.</p>
+    <section class="hero">
+      <div class="pill">✨ 100% 공식 출처 · 매일 오전 8시 자동 업데이트</div>
+      <h1>데일리 실용 인사이트 허브</h1>
+      <p class="lead">공공데이터(DART·나라장터·청약홈·기업마당)와 미국 SEC·글로벌 트렌드를 매일 검수해 정리하고, 실무에 바로 쓰는 무료 계산기 3종을 제공합니다.</p>
+      <a class="cta-btn" href="/whitehat-revenue-agent-/">오늘의 데일리 브리핑 바로 보기 &rarr;</a>
+    </section>
+
     <div class="grid">
       <a class="card" href="/whitehat-revenue-agent-/">
-        <h2>데일리 브리핑 메인 &rarr;</h2>
+        <div class="icon">📰</div>
+        <h2>데일리 브리핑 메인</h2>
         <p>정부지원금·입찰, DART·청약, 해외 히트상품, 미국 SEC 공시 최신 요약을 매일 확인하세요.</p>
       </a>
       <a class="card" href="/whitehat-revenue-agent-/tools/index.html">
-        <h2>무료 실무 계산기 3종 &rarr;</h2>
+        <div class="icon">🧮</div>
+        <h2>무료 실무 계산기 3종</h2>
         <p>해외소싱 마진 계산기, 배당·공모주 세후 실수령액 계산기, 정부지원금 자부담 계산기.</p>
       </a>
       <a class="card" href="/whitehat-revenue-agent-/guides/index.html">
-        <h2>핵심 비교 &amp; 체크리스트 가이드 &rarr;</h2>
+        <div class="icon">📘</div>
+        <h2>핵심 비교 &amp; 가이드</h2>
         <p>정부지원금 체크리스트, DART·SEC 공시 지표, 알리익스프레스 vs 알리바바 소싱 비교.</p>
       </a>
       <a class="card" href="/whitehat-revenue-agent-/en/index.html">
-        <h2>Global US SEC &amp; Product Radar &rarr;</h2>
+        <div class="icon">🌐</div>
+        <h2>Global US SEC Radar</h2>
         <p>Daily factual briefings on official U.S. SEC Form 4 / 8-K filings and global products.</p>
       </a>
     </div>
+
     <footer>
-      <p><a href="/whitehat-revenue-agent-/rss.xml">RSS 피드</a> · <a href="/whitehat-revenue-agent-/sitemap.xml">Sitemap</a></p>
+      <span>&copy; 2026 데일리 실용 인사이트 허브 · White-Hat Verified</span>
+      <span><a href="/whitehat-revenue-agent-/rss.xml">RSS 피드</a> · <a href="/whitehat-revenue-agent-/sitemap.xml">Sitemap</a></span>
     </footer>
   </div>
 </body>
